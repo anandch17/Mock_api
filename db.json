@@ -1,0 +1,52 @@
+{
+  "accounts": [
+    {
+      "id": 1001,
+      "name": "Ravi Kumar",
+      "email": "ravi.kumar@bankmail.com",
+      "address": {
+        "city": "Hyderabad"
+      }
+    },
+    {
+      "id": 1002,
+      "name": "Ananya Sharma",
+      "email": "ananya.sharma@bankmail.com",
+      "address": {
+        "city": "Bengaluru"
+      }
+    },
+    {
+      "id": 1003,
+      "name": "Mohit Verma",
+      "email": "mohit.verma@bankmail.com",
+      "address": {
+        "city": "Delhi"
+      }
+    },
+    {
+      "id": 1004,
+      "name": "Sneha Iyer",
+      "email": "sneha.iyer@bankmail.com",
+      "address": {
+        "city": "Chennai"
+      }
+    },
+    {
+      "id": 1005,
+      "name": "Amit Patel",
+      "email": "amit.patel@bankmail.com",
+      "address": {
+        "city": "Ahmedabad"
+      }
+    },
+    {
+      "id": 1006,
+      "name": "Neha Gupta",
+      "email": "neha.gupta@bankmail.com",
+      "address": {
+        "city": "Pune"
+      }
+    }
+  ]
+}
